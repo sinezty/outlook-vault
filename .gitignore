@@ -1,0 +1,26 @@
+# Kişisel arşiv verileri ve yapılandırma (GitHub'a asla gönderilmez)
+attachments/
+logs/
+config.json
+
+# Derlenmiş ikili dosyalar ve geçici derleme çıktıları
+*.exe
+dev/_pyinstaller_build/
+_pyinstaller_build/
+build/
+dist/
+*.spec
+
+# Python ve veritabanı artıkları
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+*.db.gz
+*.ost
+*.pst
+.venv/
+venv/
+.DS_Store
+Thumbs.db
